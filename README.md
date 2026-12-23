@@ -21,7 +21,8 @@ Early version (v1): free walking over a 480 × 480 m mountainside, day–night c
 
 ## Download and play
 
-Ready builds for Windows, macOS and Linux are on the [Releases](../../releases) page. Unzip and run.
+Ready builds for Windows, macOS and Linux are published on the [Releases](../../releases) page: unzip and run.
+If the page is still empty, the first build is being prepared — use [Run from source](#run-from-source) meanwhile.
 
 - **macOS:** the app is not notarized by Apple. The first time, right-click the app → **Open** → **Open**.
   If macOS says it is damaged, run `xattr -dr com.apple.quarantine "Tog' Maskani.app"` in Terminal.
@@ -87,6 +88,7 @@ version, you must publish its source under the same license — and we ask you t
 Hozir v1: erkin sayr, kun–tun, xarita va dastlabki ikki hudud vazifalari.
 
 - **O'ynash:** [Releases](../../releases) sahifasidan o'z tizimingizga mos arxivni yuklab oling, oching va ishga tushiring.
+  Sahifa hali bo'sh bo'lsa, birinchi nusxa tayyorlanmoqda — ungacha koddan ishga tushiring.
 - **Koddan ishga tushirish:** Godot 4.8 o'rnating, yuqoridagi to'rtta buyruqni bajaring.
 - **O'zgartirish kiritish sharti:** `main` tarmog'iga hech kim to'g'ridan-to'g'ri yozmaydi. Kim nimani o'zgartirsa,
   o'zgarishini **alohida branch** qilib yuklaydi va pull request ochadi. Batafsil: [CONTRIBUTING.md](CONTRIBUTING.md).
