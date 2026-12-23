@@ -1,0 +1,112 @@
+{
+ "saroy": {
+  "h": 11.0,
+  "faces": 70000,
+  "d": "A two-storey alpine mountain manor house, long rectangular building: ground floor of rough grey fieldstone, upper floor of dark weathered timber with half-timbering, steep grey slate gable roof with two small dormers, one stone chimney, a long covered wooden veranda with timber posts and railing across the whole front, wide stone steps in the middle, small-paned windows with wooden shutters, heavy oak front door. Weathered and slightly neglected, patches of moss on the stone and roof."
+ },
+ "darvoza_tosh": {
+  "h": 4.6,
+  "faces": 30000,
+  "d": "A freestanding estate entrance gateway: a massive round-arched gateway built of rough weathered granite blocks with a capstone, short stone wall stubs on both sides, and an ornate rusty wrought-iron double gate whose two leaves are swung fully open inward so the passage is clear. Moss and lichen on the stone."
+ },
+ "favvora_tosh": {
+  "h": 2.6,
+  "faces": 40000,
+  "d": "An antique ornamental stone fountain: wide round carved limestone basin with a moulded rim and leaf reliefs, a central carved pedestal carrying one smaller upper bowl with a small finial on top, dry (no water), stone weathered with dark stains and patches of green moss.",
+  "boyi": true,
+  "teskari": true
+ },
+ "ustaxona": {
+  "h": 3.2,
+  "faces": 40000,
+  "d": "A small rustic alpine tool shed: walls of rough fieldstone at the bottom and weathered vertical timber boards above, a mono-pitch roof of wooden shingles with a deep overhang, a plank door, and under the overhang against the front wall a heavy timber workbench with a wooden tool rack above it."
+ },
+ "yiqilgan_qaragay": {
+  "h": 1.7,
+  "faces": 30000,
+  "d": "A large fallen pine tree lying horizontally on its side: long straight trunk with rough reddish-brown bark, the splintered broken base at one end, several broken bare branches and a few branches with dark green needles along the trunk."
+ },
+ "tosh_devor": {
+  "h": 1.0,
+  "faces": 12000,
+  "d": "One straight segment of a low dry-stone garden wall, three metres long and one metre high, built of stacked irregular grey fieldstones with flat capstones on top, moss in the joints and on top, both ends cut flat so segments can join seamlessly."
+ },
+ "shiypon_yogoch": {
+  "h": 4.2,
+  "faces": 40000,
+  "d": "A rustic hexagonal timber gazebo: six thick weathered timber posts on a low stone-edged wooden floor, simple wooden railings between the posts with one side open as the entrance, a steep hexagonal roof of grey wooden shingles with a small finial, one built-in wooden bench inside."
+ },
+ "orindiq_yogoch": {
+  "h": 0.95,
+  "faces": 12000,
+  "d": "A rustic outdoor bench made of thick split logs and planks: a wide plank seat, a plank backrest, sturdy log legs, weathered grey-brown wood with visible grain, no paint."
+ },
+ "fonar": {
+  "h": 2.7,
+  "faces": 12000,
+  "d": "A rustic lamp post: a square weathered timber post on a small stone base carrying a black wrought-iron lantern with four frosted glass panes and a small pitched metal cap, hanging from a short iron bracket.",
+  "oq": true,
+  "teskari": true
+ },
+ "maydalagich": {
+  "h": 1.9,
+  "faces": 30000,
+  "d": "A mobile wood chipper on a single-axle trailer: boxy yellow steel body with a green engine cover, a wide black intake chute at the back, a tall curved yellow discharge chute on top, two black rubber wheels, a tow bar with a support leg at the front, used and a little dirty."
+ },
+ "machete_qol": {
+  "g": "asbob",
+  "h": 0.62,
+  "faces": 8000,
+  "d": "A single machete standing upright: a long broad slightly curved steel blade with a worn sharpened edge and a few rust spots, a riveted dark wooden handle with a lanyard hole at the bottom. Seen as one rigid piece, blade pointing straight up, handle at the bottom.",
+  "oq": true,
+  "teskari": true
+ },
+ "arra_qol": {
+  "g": "asbob",
+  "h": 0.3,
+  "faces": 25000,
+  "d": "A petrol chainsaw: orange and grey plastic engine housing with a black top handle and a rear handle with trigger, a pull-start cover, and a long flat steel guide bar with a toothed chain. Used, a little dirty with sawdust. Seen as one rigid piece from the side, guide bar pointing to the left."
+ },
+ "purkagich_qol": {
+  "g": "asbob",
+  "h": 0.26,
+  "faces": 15000,
+  "d": "A pressure washer spray gun: a black and yellow plastic pistol-grip trigger gun with a long straight stainless steel lance ending in a small brass nozzle, and a short stub of black high-pressure hose leaving the bottom of the grip. Seen as one rigid piece from the side, lance pointing to the left."
+ },
+ "karcher": {
+  "g": "asbob",
+  "h": 0.85,
+  "faces": 25000,
+  "d": "A petrol pressure washer unit on a two-wheeled steel hand-truck frame: a small yellow engine with a black pump underneath, a red fuel cap, a coiled black high-pressure hose hanging on the handle, two black rubber wheels, used and a little muddy."
+ },
+ "moy": {
+  "g": "asbob",
+  "h": 0.22,
+  "faces": 6000,
+  "d": "A vintage metal oil can with a long thin curved spout and a thumb pump lever, dark green enamel with worn edges and a few oil stains."
+ },
+ "tikan_buta": {
+  "g": "osimlik",
+  "h": 1.5,
+  "faces": 30000,
+  "d": "A dense wild bramble thicket: a tangled dome of thorny dark brown arching canes with sparse dull green and reddish autumn leaves and a few dried blackberries, overgrown and unkempt."
+ },
+ "gola": {
+  "g": "asbob",
+  "h": 0.34,
+  "faces": 6000,
+  "d": "A single freshly cut pine log section lying on its side, about one metre long and thirty centimetres thick, rough reddish-brown bark, both ends clean pale yellow saw cuts showing growth rings."
+ },
+ "otin_taxlam": {
+  "g": "asbob",
+  "h": 1.1,
+  "faces": 25000,
+  "d": "A neat stack of split firewood logs between two short upright wooden posts, three rows high and two metres long, pale cut ends facing forward, a little bark and moss."
+ },
+ "kran": {
+  "g": "asbob",
+  "h": 0.75,
+  "faces": 12000,
+  "d": "An old outdoor water gate valve: a short vertical rusty cast-iron pipe rising from a small square stone base, with a large red-painted round handwheel on top and a horizontal pipe flange on one side, weathered with flaking paint."
+ }
+}

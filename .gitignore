@@ -1,0 +1,15 @@
+# Godot keshi (har kimda o'zi qayta yaratiladi)
+.godot/
+override.cfg
+# Modellar ichidan Godot o'zi chiqarib oladigan teksturalar (GLB ichida bor)
+models/*.png
+models/*.png.import
+# Yig'ilgan nusxalar va vaqtinchalik fayllar
+build/
+video/
+*.avi
+.DS_Store
+# Shaxsiy muhitga bog'liq skriptlar
+tools/zaxira.sh
+tools/oling.sh
+manba/assist/
