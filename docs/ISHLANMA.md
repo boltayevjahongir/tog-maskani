@@ -121,3 +121,12 @@ Piktogrammalar: `python3 tools/piktogramma.py` → `tex/ic_*.png`.
 - `shaders/` yer, osmon, o't, qoya, suv, uzoq tog'lar, archa, `kir` (model ustidagi mox/zang qatlami).
 - Yangi `class_name` skript, tekstura yoki tovush qo'shilsa: `godot --headless --path . --import`.
 - Archa teksturasi (`tex/archa_shox.png`) mipmap bilan import qilinishi shart (aks holda uzoqdagi archalar siyrak ko'rinadi).
+
+## Repozitoriy va nusxa chiqarish
+
+- GitHub: `boltayevjahongir/tog-maskani` (ochiq, GPL-3.0). `main` himoyalangan: hamma o'zgarish (egasiniki ham) branch + pull request orqali kiradi.
+- Yangi o'zgarish: `git switch -c yangi/nom` → commit → `git push -u origin yangi/nom` → `gh pr create` → `gh pr merge --squash`.
+- Modellardan chiqariladigan teksturalar (`models/*.png`) git'da yo'q: `godot --headless --path . --import` ularni GLB ichidan qayta chiqaradi.
+- O'ynaladigan nusxalar: Godot eksport shablonlari (Editor → Manage Export Templates) o'rnatilgach
+  `godot --headless --path . --export-release "Windows" build/windows/TogMaskani.exe` (shuningdek `"Linux"`, `"macOS"`), keyin
+  arxivlab `gh release create v0.1.0 build/*.zip`. Sozlamalar: `export_presets.cfg`.
